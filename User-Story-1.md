@@ -8,24 +8,6 @@ Module 1:
 1.1 Giới thiệu PHP
 PHP (Hypertext Preprocessor) là một ngôn ngữ lập trình kịch bản mã nguồn mở được sử dụng rộng rãi, đặc biệt phù hợp cho việc phát triển web. Nó có thể được nhúng trực tiếp vào các tệp HTML.
 
-1.2 Cú pháp PHP
-Mã PHP luôn được đặt trong các thẻ < ?php và ? >. Một câu lệnh PHP kết thúc bằng dấu chấm phẩy (;).
-
-<?php
-    echo "Chào mừng bạn đến với PHP!";
-    $ten = "Việt Nam";
-    echo "Đất nước của tôi là " . $ten;
-?>
-Biến: Biến trong PHP bắt đầu bằng ký tự $.
-
-Ghi chú (Comment): Bạn có thể sử dụng // cho một dòng hoặc /* ... */ cho nhiều dòng để ghi chú.
-
-Phân biệt chữ hoa/thường: Các từ khóa, hàm, và lớp (class) không phân biệt chữ hoa/thường (case-insensitive). Tuy nhiên, tên biến lại phân biệt chữ hoa/thường (case-sensitive).
-Chắc chắn rồi! Dưới đây là những nội dung cơ bản về PHP, được chia thành từng phần như yêu cầu của bạn.
-
-1.1 Giới thiệu PHP
-PHP (Hypertext Preprocessor) là một ngôn ngữ lập trình kịch bản mã nguồn mở được sử dụng rộng rãi, đặc biệt phù hợp cho việc phát triển web. Nó có thể được nhúng trực tiếp vào các tệp HTML.
-
 PHP ban đầu được tạo ra bởi Rasmus Lerdorf vào năm 1994. Đến nay, nó đã trở thành một trong những ngôn ngữ phổ biến nhất để xây dựng các trang web động.
 
 1.2 Cú pháp PHP
