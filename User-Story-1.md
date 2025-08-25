@@ -77,7 +77,7 @@ Ví dụ:
         return "Xin chào, " . $ten . "!";
     }
 
-    echo chaoMung("Minh Anh");
+    echo chaoMung("Nha Phuong");
 ?>
 ```
 1.5 Vai trò của PHP trong phát triển ứng dụng web
