@@ -39,6 +39,10 @@ Route::get('/contact', function () {
 ```
 Để tạo link: route('contact.us')
 
+Route trong ứng dụng web:
++ sẽ thiết lập đường dẫn để bộ điều khiển (Controller) lấy, hoặc xử lý hoặc gửi dữ liệu (Model) ra bộ hiển thị (View)
++ sẽ thiết lập đường dẫn để thực hiển yêu cầu từ bộ hiển thị View (tưởng tác/ dữ liệu người dùng) để Controller nhận và gửi các dữ liệu hoặc thực hiện các logic của doanh nghiệp
+
 ## 2. Controllers trong Laravel
 Controllers là các class xử lý logic của các yêu cầu HTTP. Thay vì viết logic trực tiếp trong file route, bạn nên chuyển nó vào controller để code gọn gàng, dễ quản lý hơn. Controllers thường được lưu trong thư mục app/Http/Controllers.
 
