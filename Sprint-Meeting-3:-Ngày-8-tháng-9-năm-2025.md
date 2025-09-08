@@ -116,6 +116,9 @@ class PostController extends Controller
     }
 }
 ```
+
+# User Story 7
+
 ## 3. View trong Laravel
 View chứa mã HTML hiển thị giao diện người dùng. Laravel sử dụng Blade, một công cụ tạo template mạnh mẽ, giúp viết code HTML và PHP dễ dàng hơn. Các file view có đuôi .blade.php và được lưu trong thư mục resources/views.
 
@@ -164,3 +167,6 @@ use App\Http\Controllers\GreetingController;
 Route::get('/hello', [GreetingController::class, 'show']);
 ```
 Khi truy cập /hello, trang web sẽ hiển thị "Xin chào, Người dùng!".
+
+Graphic của View sử dụng thư viện CSS và JS có sẵn
+https://getbootstrap.com/docs/5.3/getting-started/introduction/
