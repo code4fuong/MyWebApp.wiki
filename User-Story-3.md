@@ -43,11 +43,10 @@ Route::get('/contact', function () {
 Controllers là các class xử lý logic của các yêu cầu HTTP. Thay vì viết logic trực tiếp trong file route, bạn nên chuyển nó vào controller để code gọn gàng, dễ quản lý hơn. Controllers thường được lưu trong thư mục app/Http/Controllers.
 
 Các bước sử dụng Controller:
-```
 Tạo Controller: Sử dụng lệnh Artisan.
 ```
 php artisan make:controller PostController
-
+```
 Định nghĩa phương thức trong Controller:
 ```
 // app/Http/Controllers/PostController.php
@@ -99,6 +98,7 @@ Tạo file resources/views/greeting.blade.php.
 Truyền dữ liệu từ Controller sang View:
 
 Sử dụng hàm view() để trả về một view và truyền dữ liệu thông qua mảng.
+```
 ```
 // app/Http/Controllers/GreetingController.php
 namespace App\Http\Controllers;
