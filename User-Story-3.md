@@ -86,6 +86,27 @@ use App\Http\Controllers\PostController;
 Route::get('/posts', [PostController::class, 'index']);
 Route::get('/posts/{id}', [PostController::class, 'show']);
 ```
+### Demo
+```
+<?php
+
+namespace App\Http\Controllers;
+
+use App\Models\Post;
+use Illuminate\Http\Request;
+
+class PostController extends Controller
+{
+    public function index()
+    {
+        // Lấy tất cả các bài viết từ database thông qua Model
+        $posts = Post::all();
+
+        // Truyền dữ liệu sang View
+        return view('posts.index', ['posts' => $posts]);
+    }
+}
+```
 ## 3. View trong Laravel
 View chứa mã HTML hiển thị giao diện người dùng. Laravel sử dụng Blade, một công cụ tạo template mạnh mẽ, giúp viết code HTML và PHP dễ dàng hơn. Các file view có đuôi .blade.php và được lưu trong thư mục resources/views.
 
