@@ -1,3 +1,6 @@
+
+# User Story 5
+
 ## 1. Route trong Laravel
 Route là cách để Laravel xác định URL nào sẽ xử lý yêu cầu của người dùng. Khi người dùng truy cập một URL, Laravel sẽ tìm kiếm một route phù hợp để xử lý yêu cầu đó. Các file route chính nằm trong thư mục routes/.
 
@@ -46,18 +49,39 @@ Route trong ứng dụng web:
 ### Code
 ```
 Route::get('/posts', [PostController::class, 'index']);
+
+
+// Kết nối Route với Controller: Trỏ route tới phương thức (method) của controller.
+
+
+// routes/web.php
+use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\PostController;
+
+Route::get('/posts', [PostController::class, 'index']);
+Route::get('/posts/{id}', [PostController::class, 'show']);
+
 ```
 ### Demo
 ![alt](https://github.com/code4fuong/MyWebApp/blob/main/demo.png)
-## 2. Controllers trong Laravel
-Controllers là các class xử lý logic của các yêu cầu HTTP. Thay vì viết logic trực tiếp trong file route, bạn nên chuyển nó vào controller để code gọn gàng, dễ quản lý hơn. Controllers thường được lưu trong thư mục app/Http/Controllers.
+
+# User Story 6
+
+## 2. Controllers - What it is
+
+Controllers là nơi [class] xử lý logic của các yêu cầu HTTP(s). 
+
+## Code
+
+Controllers thường được lưu trong thư mục app/Http/Controllers.
 
 Các bước sử dụng Controller:
-Tạo Controller: Sử dụng lệnh Artisan.
++ Tạo Controller: Sử dụng lệnh Artisan.
 ```
 php artisan make:controller PostController
 ```
-Định nghĩa phương thức trong Controller:
++ Controller là một Class.
++ Phương thức hoạt động trong Controller để miêu tả, xử lý các vận hành và logic đưa ra.
 ```
 // app/Http/Controllers/PostController.php
 namespace App\Http\Controllers;
@@ -76,16 +100,8 @@ class PostController extends Controller
         return 'Chi tiết bài viết số: ' . $id;
     }
 }
-```
-Kết nối Route với Controller: Trỏ route tới phương thức (method) của controller.
-```
-// routes/web.php
-use Illuminate\Support\Facades\Route;
-use App\Http\Controllers\PostController;
 
-Route::get('/posts', [PostController::class, 'index']);
-Route::get('/posts/{id}', [PostController::class, 'show']);
-```
+
 ### Demo
 ```
 <?php
