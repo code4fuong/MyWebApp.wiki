@@ -48,7 +48,7 @@ Route trong ứng dụng web:
 Route::get('/posts', [PostController::class, 'index']);
 ```
 ### Demo
-
+![alt](https://github.com/code4fuong/MyWebApp/blob/main/demo.png)
 ## 2. Controllers trong Laravel
 Controllers là các class xử lý logic của các yêu cầu HTTP. Thay vì viết logic trực tiếp trong file route, bạn nên chuyển nó vào controller để code gọn gàng, dễ quản lý hơn. Controllers thường được lưu trong thư mục app/Http/Controllers.
 
