@@ -83,22 +83,15 @@ php artisan make:controller PostController
 + Controller là một Class.
 + Phương thức hoạt động trong Controller để miêu tả, xử lý các vận hành và logic đưa ra.
 ```
-// app/Http/Controllers/PostController.php
-namespace App\Http\Controllers;
-
-use Illuminate\Http\Request;
-
 class PostController extends Controller
 {
-    public function index()
+   public function index()
     {
-        return 'Danh sách các bài viết.';
+        $name = "Phuong !!!";
+        return view('post', compact('name'));
     }
 
-    public function show($id)
-    {
-        return 'Chi tiết bài viết số: ' . $id;
-    }
+    
 }
 
 
