@@ -120,7 +120,7 @@ class PostController extends Controller
 # User Story 7
 
 ## 3. View trong Laravel
-View chứa mã HTML hiển thị giao diện người dùng. Laravel sử dụng Blade, một công cụ tạo template mạnh mẽ, giúp viết code HTML và PHP dễ dàng hơn. Các file view có đuôi .blade.php và được lưu trong thư mục resources/views.
+View chứa mã HTML hiển thị giao diện người dùng. Các file view có đuôi .blade.php và được lưu trong thư mục resources/views.
 
 Các bước sử dụng View:
 
