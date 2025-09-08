@@ -141,7 +141,7 @@ Tạo file resources/views/greeting.blade.php.
     <h1>Xin chào, {{ $name }}!</h1>
 </body>
 </html>
-
+```
 Truyền dữ liệu từ Controller sang View:
 
 Sử dụng hàm view() để trả về một view và truyền dữ liệu thông qua mảng.
