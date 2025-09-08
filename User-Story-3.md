@@ -39,7 +39,7 @@ Route::get('/contact', function () {
 ```
 Để tạo link: route('contact.us')
 
-2. Controllers trong Laravel
+## 2. Controllers trong Laravel
 Controllers là các class xử lý logic của các yêu cầu HTTP. Thay vì viết logic trực tiếp trong file route, bạn nên chuyển nó vào controller để code gọn gàng, dễ quản lý hơn. Controllers thường được lưu trong thư mục app/Http/Controllers.
 
 Các bước sử dụng Controller:
@@ -76,7 +76,7 @@ use App\Http\Controllers\PostController;
 Route::get('/posts', [PostController::class, 'index']);
 Route::get('/posts/{id}', [PostController::class, 'show']);
 ```
-3. View trong Laravel
+## 3. View trong Laravel
 View chứa mã HTML hiển thị giao diện người dùng. Laravel sử dụng Blade, một công cụ tạo template mạnh mẽ, giúp viết code HTML và PHP dễ dàng hơn. Các file view có đuôi .blade.php và được lưu trong thư mục resources/views.
 
 Các bước sử dụng View:
